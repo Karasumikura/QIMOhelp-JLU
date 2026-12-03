@@ -1,8 +1,8 @@
-# 奇墨
+# QIMOhelp-JLU · 奇墨
 
 学在吉大的录播攒了几十个小时，复习可以从报告开始。奇墨结合课堂转写、课件和能找到的往年题与复习经验，列出老师点名的题型、明确或暗示的必考点，也会把常考、可能考和老师明确说不考的内容分开。每个重要考点可以展开看公式、解题步骤和例题，遇到没弄懂的地方再回看对应录播。
 
-[下载奇墨 Windows x64 版](https://github.com/Karasumikura/qimo-releases/releases/latest)
+[下载 QIMOhelp-JLU Windows x64 版](https://github.com/Karasumikura/QIMOhelp-JLU/releases/latest)
 
 ## 机器学习 B 的复习报告
 
@@ -12,7 +12,7 @@
 
 ## 课堂文字稿
 
-在文字稿里搜术语就能找到对应段落。转写可选自动部署的本地模型，也可接入自己的语音 API。两种方式都有人声检测、按停顿切片和课件术语校对。课程资料页还可以读取 PPT 和 PDF，并在本机识别扫描件。
+在文字稿里搜术语就能找到对应段落。按每门课的情况，可以全部转写、只转写学在吉大没有文字的录播，或直接使用学在吉大的文字。需要转写时，可选自动部署的本地模型或自带语音 API。两种方式都有人声检测、按停顿切片和课件术语校对。课程资料页还可以读取 PPT 和 PDF，并在本机识别扫描件。
 
 ![机器学习 B 课堂文字稿界面](images/machine-learning-transcript.png)
 
@@ -26,7 +26,7 @@
 
 ## 安装和使用
 
-1. 在 [Releases](https://github.com/Karasumikura/qimo-releases/releases) 下载 `Qimo-Setup-1.0.0-x64.exe` 并运行。支持 Windows 10/11 x64，使用 Microsoft Edge WebView2 运行时。
+1. 在 [Releases](https://github.com/Karasumikura/QIMOhelp-JLU/releases) 下载 `QIMOhelp-JLU-Setup-1.0.0-x64.exe` 并运行。支持 Windows 10/11 x64，使用 Microsoft Edge WebView2 运行时。
 2. 打开奇墨，登录或注册奇墨账号。处理录播时，再连接自己的学在吉大账号。
 3. 录播转写需要 `ffmpeg` 和 `ffprobe`。可在终端运行 `winget install --id Gyan.FFmpeg -e`，安装后重新打开奇墨。首次选择本地转写时，应用会下载语音模型。
 4. 从「我的课程」选课，在「期末综合服务」开始处理。处理结束后，从「复习重点」打开报告。
